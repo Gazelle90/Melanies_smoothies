@@ -1,3 +1,2 @@
-# requirements.txt
-snowflake-snowpack-python
-streamline
+snowflake-snowpark-python
+streamlit
